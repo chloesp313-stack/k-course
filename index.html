@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>K段 · 纯外教启蒙课 — 花笙青少英语</title>
+<meta name="description" content="花笙青少英语K段启蒙课，3-6岁，Oxford Ready Kindergarten教材，全外教沉浸式教学，每周2次60分钟，8人精品小班。">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --teal:#0d9488;
+  --teal-dark:#0f766e;
+  --teal-deep:#065f56;
+  --teal-light:#ccfbf1;
+  --teal-glow:#5eead4;
+  --ink:#0f172a;
+  --slate:#475569;
+  --muted:#94a3b8;
+  --cream:#fafdfb;
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:'DM Sans',-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+
+/* ── HERO ── */
+.hero{
+  position:relative;min-height:100vh;display:flex;flex-direction:column;
+  justify-content:center;align-items:center;text-align:center;
+  background:linear-gradient(165deg,#042f2e 0%,#0f766e 35%,#0d9488 60%,#14b8a6 100%);
+  color:#fff;padding:80px 24px 60px;overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 600px 400px at 20% 30%,rgba(94,234,212,.15),transparent),
+    radial-gradient(ellipse 500px 500px at 80% 70%,rgba(204,251,241,.08),transparent);
+  pointer-events:none;
+}
+.hero::after{
+  content:'';position:absolute;bottom:-2px;left:0;right:0;height:80px;
+  background:linear-gradient(to top,#fff,transparent);pointer-events:none;
+}
+.hero-logo{
+  width:56px;height:56px;border-radius:16px;background:rgba(255,255,255,.12);
+  backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.15);
+  display:flex;align-items:center;justify-content:center;margin-bottom:28px;
+}
+.hero-logo img{height:36px;width:auto}
+.hero h1{
+  font-family:'Playfair Display',serif;font-size:clamp(32px,7vw,52px);
+  font-weight:900;letter-spacing:-1px;line-height:1.15;margin-bottom:12px;
+  position:relative;z-index:1;
+}
+.hero h1 .accent{
+  background:linear-gradient(135deg,var(--teal-glow),#a7f3d0);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  background-clip:text;
+}
+.hero .tagline{
+  font-size:clamp(15px,3.5vw,19px);opacity:.85;max-width:420px;
+  margin:0 auto 40px;line-height:1.7;position:relative;z-index:1;font-weight:500;
+}
+.hero-stats{
+  display:flex;gap:28px;position:relative;z-index:1;flex-wrap:wrap;justify-content:center;
+}
+.hero-stat{
+  background:rgba(255,255,255,.1);backdrop-filter:blur(6px);
+  border:1px solid rgba(255,255,255,.12);border-radius:14px;
+  padding:16px 20px;min-width:100px;text-align:center;
+}
+.hero-stat .num{font-size:28px;font-weight:800;color:var(--teal-glow)}
+.hero-stat .label{font-size:11px;opacity:.65;margin-top:2px;font-weight:600;letter-spacing:.3px}
+
+/* ── SECTION BASE ── */
+section{padding:72px 24px}
+.section-inner{max-width:640px;margin:0 auto}
+.sec-tag{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;
+  padding:5px 14px;border-radius:999px;margin-bottom:16px;
+  background:var(--teal-light);color:var(--teal-dark);
+}
+.sec-tag::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--teal)}
+.sec-title{
+  font-family:'Playfair Display',serif;font-size:clamp(26px,5.5vw,38px);
+  font-weight:900;letter-spacing:-.5px;line-height:1.2;margin-bottom:12px;
+}
+.sec-desc{font-size:15px;color:var(--slate);line-height:1.8;margin-bottom:32px}
+
+/* ── TEXTBOOK SECTION ── */
+.textbook-section{background:var(--cream)}
+.textbook-grid{
+  display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:24px;
+}
+.textbook-card{
+  background:#fff;border:1px solid #e2e8f0;border-radius:16px;
+  padding:16px;text-align:center;flex:1;min-width:140px;max-width:200px;
+  transition:.25s;position:relative;overflow:hidden;
+}
+.textbook-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:4px;
+  background:linear-gradient(90deg,var(--teal),var(--teal-glow));opacity:0;
+  transition:.25s;
+}
+.textbook-card:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.textbook-card:hover::before{opacity:1}
+.textbook-card img{
+  height:110px;width:auto;object-fit:contain;margin-bottom:10px;
+  border-radius:8px;
+}
+.textbook-card .tb-label{
+  font-size:12px;font-weight:700;color:var(--teal-dark);
+  letter-spacing:.3px;
+}
+.textbook-card .tb-sub{font-size:10px;color:var(--muted);margin-top:2px}
+.textbook-note{
+  background:#fff;border:1px solid #e2e8f0;border-radius:12px;
+  padding:16px 20px;font-size:13px;color:var(--slate);line-height:1.7;
+  position:relative;padding-left:48px;
+}
+.textbook-note::before{
+  content:'📖';position:absolute;left:16px;top:14px;font-size:18px;
+}
+
+/* ── FEATURES ── */
+.features-section{background:#fff}
+.feature-list{display:flex;flex-direction:column;gap:16px}
+.feature-item{
+  display:flex;align-items:flex-start;gap:16px;
+  background:var(--cream);border:1px solid #e2e8f0;border-radius:14px;
+  padding:20px;transition:.2s;
+}
+.feature-item:hover{box-shadow:0 4px 16px rgba(0,0,0,.04);transform:translateY(-1px)}
+.feature-icon{
+  width:44px;height:44px;border-radius:12px;flex-shrink:0;
+  background:var(--teal-light);display:flex;align-items:center;justify-content:center;
+  font-size:20px;
+}
+.feature-content h4{font-size:14px;font-weight:800;margin-bottom:4px}
+.feature-content p{font-size:12px;color:var(--slate);line-height:1.6}
+
+/* ── CURRICULUM ── */
+.curriculum-section{background:var(--cream)}
+.curriculum-timeline{position:relative;padding-left:28px}
+.curriculum-timeline::before{
+  content:'';position:absolute;left:8px;top:8px;bottom:8px;width:2px;
+  background:linear-gradient(to bottom,var(--teal),var(--teal-glow));border-radius:2px;
+}
+.curriculum-item{position:relative;margin-bottom:20px;padding-left:20px}
+.curriculum-item::before{
+  content:'';position:absolute;left:-24px;top:6px;width:12px;height:12px;
+  border-radius:50%;background:var(--teal);border:3px solid var(--teal-light);
+}
+.curriculum-item h4{font-size:14px;font-weight:800;color:var(--teal-dark);margin-bottom:4px}
+.curriculum-item p{font-size:12px;color:var(--slate);line-height:1.7}
+.curriculum-item .level-tag{
+  display:inline-block;font-size:10px;font-weight:700;
+  padding:2px 8px;border-radius:4px;margin-bottom:6px;
+  background:var(--teal-light);color:var(--teal-dark);
+}
+
+/* ── VIDEO ── */
+.video-section{background:#fff}
+.video-wrapper{
+  position:relative;border-radius:16px;overflow:hidden;
+  box-shadow:0 8px 32px rgba(0,0,0,.12);background:#000;
+}
+.video-wrapper video{width:100%;display:block}
+.video-overlay{
+  position:absolute;inset:0;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  background:rgba(0,0,0,.25);transition:.3s;cursor:pointer;
+}
+.video-overlay.hidden{opacity:0;pointer-events:none}
+.video-play{
+  width:64px;height:64px;border-radius:50%;
+  background:rgba(255,255,255,.2);backdrop-filter:blur(8px);
+  border:2px solid rgba(255,255,255,.3);
+  display:flex;align-items:center;justify-content:center;
+  font-size:24px;color:#fff;transition:.2s;
+}
+.video-wrapper:hover .video-play{transform:scale(1.08);background:rgba(255,255,255,.28)}
+.video-label{font-size:12px;color:rgba(255,255,255,.8);margin-top:12px;font-weight:600;letter-spacing:.5px}
+.video-controls{
+  display:flex;justify-content:center;gap:12px;margin-top:16px;
+}
+.v-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:10px 24px;border-radius:999px;font-size:13px;font-weight:700;
+  border:none;cursor:pointer;transition:.2s;
+}
+.v-btn-play{background:var(--teal);color:#fff}
+.v-btn-play:hover{background:var(--teal-dark)}
+.v-btn-stop{background:#f1f5f9;color:var(--slate);border:1px solid #e2e8f0}
+.v-btn-stop:hover{background:#e2e8f0}
+
+/* ── EXPECTED ── */
+.expected-section{
+  background:linear-gradient(165deg,#042f2e 0%,#0f766e 50%,#0d9488 100%);
+  color:#fff;
+}
+.expected-section .sec-tag{background:rgba(255,255,255,.12);color:var(--teal-glow)}
+.expected-section .sec-tag::before{background:var(--teal-glow)}
+.expected-section .sec-title{color:#fff}
+.expected-section .sec-desc{color:rgba(255,255,255,.75)}
+.expected-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.expected-card{
+  background:rgba(255,255,255,.08);backdrop-filter:blur(6px);
+  border:1px solid rgba(255,255,255,.1);border-radius:14px;
+  padding:20px 16px;text-align:center;transition:.2s;
+}
+.expected-card:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.expected-card .ec-num{font-size:28px;font-weight:900;color:var(--teal-glow)}
+.expected-card .ec-label{font-size:12px;color:rgba(255,255,255,.75);margin-top:4px;font-weight:500}
+
+/* ── PHILOSOPHY ── */
+.philosophy-section{background:#fff}
+.philosophy-box{
+  background:var(--cream);border:1px solid #e2e8f0;border-radius:16px;
+  padding:28px 24px;text-align:center;position:relative;overflow:hidden;
+}
+.philosophy-box::before{
+  content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);
+  width:60px;height:4px;border-radius:2px;
+  background:linear-gradient(90deg,var(--teal),var(--teal-glow));
+}
+.philosophy-box .ph-quote{
+  font-family:'Playfair Display',serif;font-size:20px;font-weight:700;
+  line-height:1.5;color:var(--teal-deep);margin-bottom:12px;
+}
+.philosophy-box .ph-sub{font-size:13px;color:var(--slate);line-height:1.7}
+
+/* ── CTA ── */
+.cta-section{
+  background:linear-gradient(165deg,#042f2e 0%,#0f766e 50%,#14b8a6 100%);
+  color:#fff;text-align:center;padding:80px 24px 60px;position:relative;
+}
+.cta-section::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse 400px 300px at 50% 30%,rgba(94,234,212,.1),transparent);
+  pointer-events:none;
+}
+.cta-section h2{
+  font-family:'Playfair Display',serif;font-size:clamp(26px,5.5vw,36px);
+  font-weight:900;margin-bottom:12px;position:relative;z-index:1;
+}
+.cta-section .cta-sub{font-size:15px;opacity:.8;margin-bottom:36px;position:relative;z-index:1}
+.cta-btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:16px 40px;background:#fff;color:var(--teal-dark);
+  font-weight:800;font-size:16px;border-radius:999px;text-decoration:none;
+  transition:.25s;position:relative;z-index:1;
+  box-shadow:0 4px 20px rgba(0,0,0,.15);
+}
+.cta-btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(0,0,0,.2)}
+.cta-qr{
+  display:flex;flex-direction:column;align-items:center;gap:8px;
+  margin-top:28px;position:relative;z-index:1;
+}
+.cta-qr img{
+  width:110px;height:110px;border-radius:14px;
+  border:3px solid rgba(255,255,255,.2);
+}
+.cta-qr span{font-size:12px;opacity:.6}
+.cta-address{
+  font-size:12px;opacity:.5;margin-top:20px;position:relative;z-index:1;
+  line-height:1.6;
+}
+
+/* ── FOOTER ── */
+footer{
+  text-align:center;padding:28px 24px;
+  color:var(--muted);font-size:11px;background:#fff;
+  border-top:1px solid #f1f5f9;
+}
+
+/* ── ANIMATIONS ── */
+.fade-in{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.fade-in.visible{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="hero-logo">
+    <img src="./logo-blue.png" alt="花笙青少英语">
+  </div>
+  <h1>K段启蒙课<br><span class="accent">让孩子爱上英语</span></h1>
+  <p class="tagline">3-6岁 · Oxford Ready Kindergarten<br>全外教沉浸式教学，每周2次，8人精品小班</p>
+  <div class="hero-stats">
+    <div class="hero-stat"><div class="num">3-6</div><div class="label">适合年龄</div></div>
+    <div class="hero-stat"><div class="num">2次</div><div class="label">每周课频</div></div>
+    <div class="hero-stat"><div class="num">60</div><div class="label">分钟/次</div></div>
+    <div class="hero-stat"><div class="num">8人</div><div class="label">精品小班</div></div>
+  </div>
+</section>
+
+<!-- ═══ 教材介绍 ═══ -->
+<section class="textbook-section">
+  <div class="section-inner fade-in">
+    <div class="sec-tag">核心教材</div>
+    <h2 class="sec-title">Oxford Ready Kindergarten</h2>
+    <p class="sec-desc">牛津大学出版社专为3-6岁幼儿研发的英语启蒙体系，以主题式教学为框架，融合听力输入、口语表达、自然拼读与认知发展，让孩子在纯英语环境中自然习得语言。</p>
+    <div class="textbook-grid">
+      <div class="textbook-card">
+        <img src="./Oxford Ready 3.jpg" alt="Oxford Ready Level 3">
+        <div class="tb-label">Level 3</div>
+        <div class="tb-sub">启蒙入门</div>
+      </div>
+      <div class="textbook-card">
+        <img src="./Oxford Ready 4-6.png" alt="Oxford Ready Level 4-6">
+        <div class="tb-label">Level 4-6</div>
+        <div class="tb-sub">进阶提升</div>
+      </div>
+    </div>
+    <div class="textbook-note">
+      花笙从 ORK 第3册开始教学，按学期推进，一个学期完成一本教材。Level 3、4、5、6 均可开课，根据孩子入学测评结果匹配对应级别。
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 课程特色 ═══ -->
+<section class="features-section">
+  <div class="section-inner fade-in">
+    <div class="sec-tag">课程特色</div>
+    <h2 class="sec-title">为什么选择花笙K段启蒙？</h2>
+    <p class="sec-desc">不是一周来一次的"外教体验课"，而是每周两次、持续整学期的沉浸式英语环境。</p>
+    <div class="feature-list">
+      <div class="feature-item">
+        <div class="feature-icon">🗣️</div>
+        <div class="feature-content">
+          <h4>全外教授课</h4>
+          <p>外教全天驻场，100%英语授课。不是"走穴式"外教，而是稳定、负责、懂孩子的全职老师，和孩子建立真实的情感连接。</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">👩‍🏫</div>
+        <div class="feature-content">
+          <h4>中教辅助管理</h4>
+          <p>中教老师全程跟进课堂纪律、学习记录和家长沟通。外教专注教学，中教保障学习效果落地，双师配合让家长放心。</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🎵</div>
+        <div class="feature-content">
+          <h4>玩中学、学中乐</h4>
+          <p>儿歌、游戏、故事、手工——用3-6岁孩子最自然的学习方式，在纯英语环境中建立语感和语音意识。</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">📱</div>
+        <div class="feature-content">
+          <h4>配套音视频 + 正版APP</h4>
+          <p>每节课配套听力练习和跟读打卡，正版Oxford Ready APP在线学习，课堂之外也有纯英语输入环境。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 课程推进 ═══ -->
+<section class="curriculum-section">
+  <div class="section-inner fade-in">
+    <div class="sec-tag">课程体系</div>
+    <h2 class="sec-title">一个学期，一本教材</h2>
+    <p class="sec-desc">按学期稳步推进，从Level 3起步，根据孩子水平逐级进阶。每册教材覆盖听说读写四个维度，螺旋式上升。</p>
+    <div class="curriculum-timeline">
+      <div class="curriculum-item">
+        <div class="level-tag">Level 3 · 入门</div>
+        <h4>基础听说 + 语音意识</h4>
+        <p>26个字母认读与发音，基础日常词汇积累，简单指令理解与回应，课堂歌曲和韵律操练。</p>
+      </div>
+      <div class="curriculum-item">
+        <div class="level-tag">Level 4 · 进阶</div>
+        <h4>短句表达 + 主题词汇</h4>
+        <p>从单词过渡到简单句型，主题式教学（家庭、动物、颜色等），开始独立完成课堂任务。</p>
+      </div>
+      <div class="curriculum-item">
+        <div class="level-tag">Level 5 · 提升</div>
+        <h4>对话能力 + 自然拼读</h4>
+        <p>引入自然拼读规则，短句对话练习，简单绘本阅读启蒙，听力理解能力显著提升。</p>
+      </div>
+      <div class="curriculum-item">
+        <div class="level-tag">Level 6 · 衔接</div>
+        <h4>自信表达 + 幼小衔接</h4>
+        <p>完整句子输出，简单阅读和书写准备，为进入P0段（Power Up Starter）打下扎实基础。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 课堂精彩瞬间 ═══ -->
+<section class="video-section">
+  <div class="section-inner fade-in">
+    <div class="sec-tag">课堂实录</div>
+    <h2 class="sec-title">看看孩子们的课堂</h2>
+    <p class="sec-desc">真实的外教课堂，看看孩子们在花笙是怎么学英语的。</p>
+    <div class="video-wrapper">
+      <video id="k-video" src="./K段外教课堂.mp4" playsinline></video>
+      <div id="k-overlay" class="video-overlay" onclick="playVideo()">
+        <div class="video-play">▶</div>
+        <div class="video-label">点击播放</div>
+      </div>
+    </div>
+    <div class="video-controls">
+      <button class="v-btn v-btn-play" id="play-btn" onclick="playVideo()">▶ 播放</button>
+      <button class="v-btn v-btn-stop" id="stop-btn" onclick="stopVideo()" style="display:none">■ 停止</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 预期成果 ═══ -->
+<section class="expected-section">
+  <div class="section-inner fade-in">
+    <div class="sec-tag">学习成果</div>
+    <h2 class="sec-title">一个学期后</h2>
+    <p class="sec-desc">持续、系统的学习，孩子的进步看得见。</p>
+    <div class="expected-grid">
+      <div class="expected-card">
+        <div class="ec-num">500+</div>
+        <div class="ec-label">听力词汇</div>
+      </div>
+      <div class="expected-card">
+        <div class="ec-num">100+</div>
+        <div class="ec-label">认读词汇</div>
+      </div>
+      <div class="expected-card">
+        <div class="ec-num">26</div>
+        <div class="ec-label">字母发音</div>
+      </div>
+      <div class="expected-card">
+        <div class="ec-num">100%</div>
+        <div class="ec-label">愿意开口说</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 教学理念 ═══ -->
+<section class="philosophy-section">
+  <div class="section-inner fade-in">
+    <div class="philosophy-box">
+      <div class="ph-quote">"外教懂孩子、负责任，<br>玩中学、学中乐、乐中成长。"</div>
+      <div class="ph-sub">在花笙的英语启蒙，过程轻松但效果扎实。我们相信，每个孩子都能在对的方法里，自然地爱上英语。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA ═══ -->
+<section class="cta-section">
+  <h2>让孩子的英语启蒙<br>走对第一步</h2>
+  <p class="cta-sub">预约免费测评，了解孩子适合哪个级别</p>
+  <a href="#cta-qr" class="cta-btn">立即预约试听</a>
+  <div class="cta-qr" id="cta-qr">
+    <img src="./花笙青少二维码.jpg" alt="扫码咨询">
+    <span>扫码咨询课程详情</span>
+  </div>
+  <p class="cta-address">📍 广州黄埔区万科城市之光A区正门商铺二楼<br>（地铁5号线文冲A出口100m）</p>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  花笙青少英语 · 让每个孩子掌握英文<br>
+  © 2026 花笙教育 All Rights Reserved
+</footer>
+
+<script>
+/* Video controls */
+var video = document.getElementById('k-video');
+var overlay = document.getElementById('k-overlay');
+var playBtn = document.getElementById('play-btn');
+var stopBtn = document.getElementById('stop-btn');
+
+function playVideo() {
+  video.play();
+  overlay.classList.add('hidden');
+  playBtn.style.display = 'none';
+  stopBtn.style.display = 'inline-flex';
+}
+function stopVideo() {
+  video.pause();
+  video.currentTime = 0;
+  overlay.classList.remove('hidden');
+  stopBtn.style.display = 'none';
+  playBtn.style.display = 'inline-flex';
+}
+video.addEventListener('ended', function() {
+  overlay.classList.remove('hidden');
+  stopBtn.style.display = 'none';
+  playBtn.style.display = 'inline-flex';
+});
+
+/* Scroll reveal */
+var faders = document.querySelectorAll('.fade-in');
+var observer = new IntersectionObserver(function(entries) {
+  entries.forEach(function(e) {
+    if (e.isIntersecting) { e.target.classList.add('visible'); }
+  });
+}, { threshold: 0.15 });
+faders.forEach(function(f) { observer.observe(f); });
+</script>
+
+</body>
+</html>
